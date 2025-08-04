@@ -53,13 +53,14 @@ Open your browser and interact with the 3D object!
 
 📸 Preview
 
-![alt text](image.png)
+<img width="2156" height="1460" alt="image" src="https://github.com/user-attachments/assets/532c5a88-e25b-4314-b1e5-0db66d18d2a9" />
+
 
 📦 Dependencies
 Make sure to use the correct OrbitControls.js from the Three.js examples directory under jsm/controls/.
 
 You can get it from:
-https://github.com/AI-withUralov
+https://github.com/AI-withUralov/threejs-icosahedron-viewer
 
 📄 License
 MIT License
